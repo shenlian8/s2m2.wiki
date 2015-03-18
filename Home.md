@@ -18,3 +18,10 @@ Array ( [year] => 数字农历年
         [weekday] => 数字星期日期，〇为星期天
         [cweekday] => 中文星期日期 ) 
 ```
+
+To use the the class:
+```php
+$a = new s2m();
+$re = $a->getMDate(2001, 3, 12);
+print_r($re);
+```
