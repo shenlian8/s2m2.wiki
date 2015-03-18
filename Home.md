@@ -1,6 +1,6 @@
 # Welcome to the s2m2 wiki!
 
-### This is a PHP-program to show, how to convert Gregorian Calendar to Chinese Calendar.
+#### This is a PHP-program to show, how to convert Gregorian Calendar to Chinese Calendar.
 
 ![s2m2](https://cloud.githubusercontent.com/assets/9590431/6704681/4b013362-cd4c-11e4-9139-d6f97e4e91a5.jpg)
 
